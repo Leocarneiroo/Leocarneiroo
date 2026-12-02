@@ -82,7 +82,22 @@ Hoje construo projetos de ponta a ponta, da coleta e limpeza ao modelo e ao pain
 | Pós-graduação em Administração | FGV | concluída em 12/2014 |
 | Tecnólogo em Gastronomia | Univille | concluído em 12/2012 |
 
-**Cursos:** AWS Academy Cloud Foundations (04/2023), AWS Academy Cloud Developing (07/2023).
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.credly.com/org/amazon-web-services/badge/aws-academy-graduate-cloud-foundations-training-bad"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="120" alt="AWS Academy Cloud Foundations" /></a><br/>
+      <b>AWS Academy Cloud Foundations</b><br/>
+      <sub>concluído em 04/2023</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.credly.com/org/amazon-web-services/badge/aws-academy-graduate-cloud-developing-training-badg"><img src="https://images.credly.com/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" width="120" alt="AWS Academy Cloud Developing" /></a><br/>
+      <b>AWS Academy Cloud Developing</b><br/>
+      <sub>concluído em 07/2023</sub>
+    </td>
+  </tr>
+</table>
+
 
 **Idiomas:** Português, Inglês, Espanhol e Francês.
 
