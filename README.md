@@ -10,7 +10,7 @@
 
 <p align="left">Buscando a primeira oportunidade <b>júnior remota</b> em dados ou IA.</p>
 
-<img src="ferramentas.svg" alt="Ferramentas mais utilizadas" width="860" />
+
 
 ---
 
