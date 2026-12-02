@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Ferramentas mais utilizadas">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#18243a"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#020617" flood-opacity=".28"/></filter>
+  <style>
+    text{font-family:Inter,"Segoe UI",Arial,sans-serif}
+    .heading{font-size:24px;font-weight:700;fill:#f8fafc;letter-spacing:-.5px}
+    .sub{font-size:12px;fill:#94a3b8}
+    .tool{font-size:14px;font-weight:600;fill:#e2e8f0}
+    .freq{font-size:11px;font-weight:600;fill:#a5b4fc}
+    .freqg{font-size:11px;font-weight:600;fill:#6ee7b7}
+    .freqa{font-size:11px;font-weight:600;fill:#fcd34d}
+    .foot{font-size:11px;fill:#94a3b8}
+  </style>
+</defs>
+<rect width="1000" height="420" rx="22" fill="#e9eef5"/>
+<rect x="16" y="16" width="968" height="388" rx="20" fill="url(#bg)" filter="url(#shadow)"/>
+<circle cx="910" cy="50" r="95" fill="#6366f1" opacity=".08"/><circle cx="940" cy="90" r="56" fill="#38bdf8" opacity=".06"/>
+<rect x="42" y="40" width="5" height="28" rx="2.5" fill="url(#blue)"/>
+<text x="60" y="57" class="heading">Ferramentas mais utilizadas</text>
+<text x="60" y="78" class="sub">Stack de análise de dados, machine learning e automação</text>
+<g opacity=".65"><rect x="826" y="43" width="126" height="28" rx="14" fill="#26344c" stroke="#334155"/><circle cx="842" cy="57" r="4" fill="#38bdf8"/><text x="854" y="61" font-size="10.5" font-weight="600" fill="#cbd5e1">DATA TOOLKIT</text></g>
+<!-- left column -->
+<g>
+ <text x="60" y="122" class="tool">Python</text><text x="410" y="122" text-anchor="end" class="freq">DIA A DIA</text>
+ <rect x="60" y="132" width="350" height="8" rx="4" fill="#29364b"/><rect x="60" y="132" width="350" height="8" rx="4" fill="url(#blue)"/>
+ <text x="60" y="164" class="tool">pandas</text><text x="410" y="164" text-anchor="end" class="freq">DIA A DIA</text>
+ <rect x="60" y="174" width="350" height="8" rx="4" fill="#29364b"/><rect x="60" y="174" width="350" height="8" rx="4" fill="url(#blue)"/>
+ <text x="60" y="206" class="tool">scikit-learn</text><text x="410" y="206" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="60" y="216" width="350" height="8" rx="4" fill="#29364b"/><rect x="60" y="216" width="245" height="8" rx="4" fill="url(#green)"/>
+ <text x="60" y="248" class="tool">SQL (MySQL)</text><text x="410" y="248" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="60" y="258" width="350" height="8" rx="4" fill="#29364b"/><rect x="60" y="258" width="245" height="8" rx="4" fill="url(#green)"/>
+ <text x="60" y="290" class="tool">Power BI</text><text x="410" y="290" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="60" y="300" width="350" height="8" rx="4" fill="#29364b"/><rect x="60" y="300" width="245" height="8" rx="4" fill="url(#green)"/>
+ <text x="60" y="332" class="tool">Git / GitHub</text><text x="410" y="332" text-anchor="end" class="freq">DIA A DIA</text>
+ <rect x="60" y="342" width="350" height="8" rx="4" fill="#29364b"/><rect x="60" y="342" width="350" height="8" rx="4" fill="url(#blue)"/>
+</g>
+<path d="M482 105V358" stroke="#334155" stroke-width="1"/>
+<!-- right column -->
+<g>
+ <text x="530" y="122" class="tool">NumPy</text><text x="940" y="122" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="530" y="132" width="410" height="8" rx="4" fill="#29364b"/><rect x="530" y="132" width="287" height="8" rx="4" fill="url(#green)"/>
+ <text x="530" y="164" class="tool">XGBoost</text><text x="940" y="164" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="530" y="174" width="410" height="8" rx="4" fill="#29364b"/><rect x="530" y="174" width="287" height="8" rx="4" fill="url(#green)"/>
+ <text x="530" y="206" class="tool">LightGBM</text><text x="940" y="206" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="530" y="216" width="410" height="8" rx="4" fill="#29364b"/><rect x="530" y="216" width="287" height="8" rx="4" fill="url(#green)"/>
+ <text x="530" y="248" class="tool">GitHub Actions</text><text x="940" y="248" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="530" y="258" width="410" height="8" rx="4" fill="#29364b"/><rect x="530" y="258" width="287" height="8" rx="4" fill="url(#green)"/>
+ <text x="530" y="290" class="tool">Jupyter</text><text x="940" y="290" text-anchor="end" class="freqg">FREQUENTE</text>
+ <rect x="530" y="300" width="410" height="8" rx="4" fill="#29364b"/><rect x="530" y="300" width="287" height="8" rx="4" fill="url(#green)"/>
+ <text x="530" y="332" class="tool">PySpark</text><text x="940" y="332" text-anchor="end" class="freqa">EM ESTUDO</text>
+ <rect x="530" y="342" width="410" height="8" rx="4" fill="#29364b"/><rect x="530" y="342" width="164" height="8" rx="4" fill="url(#amber)"/>
+</g>
+<path d="M60 372H940" stroke="#334155" stroke-width="1"/>
+<circle cx="64" cy="387" r="3" fill="#64748b"/><text x="74" y="391" class="foot">As barras representam frequência de uso nos projetos, não nível de proficiência.</text>
+</svg>
