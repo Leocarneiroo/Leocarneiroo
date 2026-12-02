@@ -60,16 +60,14 @@ Hoje construo projetos de ponta a ponta, da coleta e limpeza ao modelo e ao pain
 
 ## 🚀 Projetos
 
-| Projeto | Problema real que resolve | Tecnologias |
-|---|---|---|
-| [**projeto-semantix-dengue**](https://github.com/Leocarneiroo/projeto-semantix-dengue) | Notificações semanais de dengue em 5.560 municípios viram previsão para orientar vigilância e planejamento. A persistência venceu o LightGBM em 2024 (WAPE 26,1% contra 44,0%), e o resultado ficou documentado. | Python, pandas, LightGBM, Random Forest, séries temporais, NASA POWER |
-| [**credit-card-fraud-detection**](https://github.com/Leocarneiroo/credit-card-fraud-detection) | 284.807 transações com 0,173% de fraude viram uma triagem por risco para revisão humana. AP de 0,773, ROC-AUC de 0,957 e 39 das 52 fraudes capturadas no teste. | Python, scikit-learn, Random Forest, XGBoost, LightGBM |
-| [**bova11-dashboard-code**](https://github.com/Leocarneiroo/bova11-dashboard-code) | Cadeias de opções da B3 viram dashboards de gregas, GEX, Max Pain e fluxo. O projeto tem 20+ módulos, cerca de 27 mil linhas e uma auditoria com 14 achados documentados. | Python, pandas, NumPy, HTML, GitHub Pages |
-| [**EWZ-Dashboard**](https://github.com/Leocarneiroo/EWZ-Dashboard) | Arquivos diários de EWZ e SPY viram dashboards e backtest de market breadth, com publicação automática. | Python, pandas, GitHub Actions, GitHub Pages |
-| [**powerbi-games-sales-analysis**](https://github.com/Leocarneiroo/powerbi-games-sales-analysis) | Vendas de games viram um dashboard para comparar gêneros, publishers, plataformas e regiões. | Power BI, DAX, Power Query, PBIP |
-| [**data-science-projects**](https://github.com/Leocarneiroo/data-science-projects) | Projetos da formação EBAC, de pré-processamento a modelos supervisionados, validação e comparação. | Python, pandas, scikit-learn, XGBoost, Jupyter |
-
-**Painéis publicados:** [dengue](https://leocarneiroo.github.io/projeto-semantix-dengue/), [BOVA11](https://leocarneiroo.github.io/bova11-dashboard/) e [EWZ/SPY](https://leocarneiroo.github.io/EWZ-Dashboard/). **Case de fraude:** [apresentação em HTML](https://leocarneiroo.github.io/credit-card-fraud-detection/apresentacao/).
+| Projeto | Problema real que resolve | Tecnologias | Painel |
+|---|---|---|---|
+| [**projeto-semantix-dengue**](https://github.com/Leocarneiroo/projeto-semantix-dengue) | Notificações semanais de dengue em 5.560 municípios viram previsão para orientar vigilância e planejamento. A persistência venceu o LightGBM em 2024 (WAPE 26,1% contra 44,0%), e o resultado ficou documentado. | Python, pandas, LightGBM, Random Forest, séries temporais, NASA POWER | [abrir painel](https://leocarneiroo.github.io/projeto-semantix-dengue/) |
+| [**credit-card-fraud-detection**](https://github.com/Leocarneiroo/credit-card-fraud-detection) | 284.807 transações com 0,173% de fraude viram uma triagem por risco para revisão humana. AP de 0,773, ROC-AUC de 0,957 e 39 das 52 fraudes capturadas no teste. | Python, scikit-learn, Random Forest, XGBoost, LightGBM | [ver apresentação](https://leocarneiroo.github.io/credit-card-fraud-detection/apresentacao/) |
+| [**bova11-dashboard-code**](https://github.com/Leocarneiroo/bova11-dashboard-code) | Cadeias de opções da B3 viram dashboards de gregas, GEX, Max Pain e fluxo. O projeto tem 20+ módulos, cerca de 27 mil linhas e uma auditoria com 14 achados documentados. | Python, pandas, NumPy, HTML, GitHub Pages | [abrir dashboard](https://leocarneiroo.github.io/bova11-dashboard/) |
+| [**EWZ-Dashboard**](https://github.com/Leocarneiroo/EWZ-Dashboard) | Arquivos diários de EWZ e SPY viram dashboards e backtest de market breadth, com publicação automática. | Python, pandas, GitHub Actions, GitHub Pages | [abrir dashboard](https://leocarneiroo.github.io/EWZ-Dashboard/) |
+| [**powerbi-games-sales-analysis**](https://github.com/Leocarneiroo/powerbi-games-sales-analysis) | Vendas de games viram um dashboard para comparar gêneros, publishers, plataformas e regiões. | Power BI, DAX, Power Query, PBIP | — |
+| [**data-science-projects**](https://github.com/Leocarneiroo/data-science-projects) | Projetos da formação EBAC, de pré-processamento a modelos supervisionados, validação e comparação. | Python, pandas, scikit-learn, XGBoost, Jupyter | — |
 
 ---
 
