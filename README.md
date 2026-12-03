@@ -18,7 +18,7 @@
 
 Passei nove anos como sócio administrador de uma joalheria e ótica em Joinville, decidindo preço, compra e estoque a partir do ERP e de planilhas. Foi ali que aprendi a pergunta que guia tudo o que construo: **qual decisão esse número muda?**
 
-Desde 2022 opero opções na B3 e passei a automatizar as análises em Python: gregas, volatilidade, risco e dashboards de fluxo. A necessidade de entender o mercado virou formação e portfólio. Concluí o curso **Profissão Cientista de Dados** da EBAC (630 h) em outubro de 2026 e curso **Análise e Desenvolvimento de Sistemas** no SENAI, com conclusão prevista para 07/2029.
+Desde 2022 opero opções na B3 e passei a automatizar as análises em Python: gregas, volatilidade, risco e dashboards de fluxo. A necessidade de entender o mercado virou formação e portfólio. Concluí o curso **Profissão Cientista de Dados** da EBAC em outubro de 2026 e curso **Análise e Desenvolvimento de Sistemas** no SENAI, com conclusão prevista para 07/2029.
 
 Hoje construo projetos de ponta a ponta, da coleta e limpeza ao modelo e ao painel publicado. Gosto de comparar com baselines, validar no tempo e documentar o que não funcionou. Busco minha primeira vaga **júnior remota** em dados ou IA.
 
